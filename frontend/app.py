@@ -2,7 +2,6 @@ import streamlit as st
 import pandas as pd
 import sys, os
 import matplotlib.pyplot as plt
-from backend.resume_parser import extract_skills_from_resume
 
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 
